@@ -19,11 +19,9 @@ The package includes typescript typings and docstrings.
 [npm: @booker25/sdk](https://www.npmjs.com/package/@booker25/sdk) 
 
 
-In a script tag through unpkg
+You can also use the module in a script tag using unpkg.
 In this case you will be using the esm module instead of the comonjs module.
 
-<script type="module">
-
+`<script type="module">
     import Booker25 from "https://unpkg.com/@booker25/sdk@0.0.4/dist/esm/index.js";
-
-</script>
+</script>`
