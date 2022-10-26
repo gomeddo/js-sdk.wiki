@@ -31,7 +31,7 @@ Syntax
 ```javascript
 withType('<sfId1>')
 withType('<sfId1>', '<sfId2>')
-withType('<sfId1>', '<sfId2>', /* … ,*/ <sfIdN>)
+withType('<sfId1>', '<sfId2>', /* … ,*/ '<sfIdN>')
 ```
 **Parameters**: `sfIdN`
 The Ids of the resource types you want to filter on.
