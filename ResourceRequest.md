@@ -14,7 +14,7 @@ Syntax
 ```javascript
 includeAllResourcesAt('<sfId1>')
 includeAllResourcesAt('<sfId1>', '<sfId2>')
-includeAllResourcesAt('<sfId1>', '<sfId2>', /* … ,*/ <sfIdN>)
+includeAllResourcesAt('<sfId1>', '<sfId2>', /* … ,*/ '<sfIdN>')
 ```
 **Parameters**: `sfIdN`
 The Ids of the resources you want to retrieve. Child resources will also be retrieved.
