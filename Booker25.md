@@ -5,5 +5,21 @@ The main object of the booker25 SDK. This object is constructed to establish the
 ## Example
 
 ```javascript
+import Booker25 from "@booker25/sdk"
 
+const b25 = new Booker25('<api key>')
+const resourceResult = await b25.buildResourceRequest().getResults()
 ```
+
+constructor(apiKey: string, environment?: Environment);
+
+apiKey - The api key generated from the booker25 widget general settings page.
+
+environment - What environment to connect to. Default: Environment.PRODUCTION
+
+| Method | Description |
+| --- | --- |
+| `buildResourceRequest()` | Creates a new [ResourceRequest](/ResourceRequest) |
+| `saveReservation(reservation)` | Saves a Reservation object to Salesforce |
+| `calculatePrice(reservation)` | Calculates the pricing fields on a Reservation object |
+
