@@ -20,6 +20,6 @@ environment - What environment to connect to. Default: Environment.PRODUCTION
 | Method | Description |
 | --- | --- |
 | `buildResourceRequest()` | Creates a new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) |
-| `saveReservation(reservation)` | Saves a Reservation object to Salesforce |
-| `calculatePrice(reservation)` | Calculates the pricing fields on a Reservation object |
+| `saveReservation(reservation)` | Saves a [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) object to Salesforce |
+| `calculatePrice(reservation)` | Calculates the pricing fields on a [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) object |
 
