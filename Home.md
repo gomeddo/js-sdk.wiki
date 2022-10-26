@@ -9,3 +9,21 @@ To do this the SDK provides helper objects and methods that allow you to:
 5. Run your configured booker25 price calculation without inserting the reservation.
 
 In this wiki you will find the technical documentation explaining the different objects and methods in the SDK.
+
+## Installing the SDK
+
+The sdk can be installed through your preferred javascript package manager from the npm registry.
+
+The package includes typescript typings and docstrings.
+
+[npm: @booker25/sdk](https://www.npmjs.com/package/@booker25/sdk) 
+
+
+In a script tag through unpkg
+In this case you will be using the esm module instead of the comonjs module.
+
+<script type="module">
+
+    import Booker25 from "https://unpkg.com/@booker25/sdk@0.0.4/dist/esm/index.js";
+
+</script>
