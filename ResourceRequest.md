@@ -11,7 +11,7 @@ const resourceResult = b25.buildResourceRequest()
 
 ### includeAllResourcesAt
 Syntax
-```
+```javascript
 includeAllResourcesAt('<sfId1>')
 includeAllResourcesAt('<sfId1>', '<sfId2>')
 includeAllResourcesAt('<sfId1>', '<sfId2>', /* … ,*/ <sfIdN>)
@@ -28,7 +28,7 @@ Filter for all resources passed through and all children of those resources.
 
 ### withType
 Syntax
-```
+```javascript
 withType('<sfId1>')
 withType('<sfId1>', '<sfId2>')
 withType('<sfId1>', '<sfId2>', /* … ,*/ <sfIdN>)
@@ -45,10 +45,10 @@ Only return resources of the specified types
 
 ### withCondition
 Syntax
-```
-withCondition(<condition>)
-withCondition(<condition>, <condition>)
-withCondition(<condition>, <condition>, /* … ,*/ <condition>)
+```javascript
+withCondition('<condition>')
+withCondition('<condition>', '<condition>')
+withCondition('<condition>', '<condition>', /* … ,*/ '<condition>')
 ```
 **Parameters**: `<conditionN>`
 The condition(s) you want to filter on.
