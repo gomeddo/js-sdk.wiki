@@ -1,6 +1,6 @@
 # Booker25
 
-The main object of the Booker25 SDK. This object is constructed to establish the connection with the salesforce org through the widget proxy.
+The main object of the Booker25 SDK. This object is constructed to establish the connection with the Salesforce org through the widget proxy.
 
 ## Example
 
