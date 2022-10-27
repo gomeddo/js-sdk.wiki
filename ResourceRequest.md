@@ -9,6 +9,8 @@ const resourceResult = b25.buildResourceRequest()
    .getResults()
 ```
 
+***
+
 ### includeAllResourcesAt
 Syntax
 ```javascript
@@ -27,6 +29,8 @@ The updated resource request.
 
 Filter for all resources passed through and all children of those resources.
 
+***
+
 ### withType
 Syntax
 ```javascript
@@ -44,6 +48,8 @@ The updated resource request.
 **Description**
 
 Only return resources of the specified types
+
+***
 
 ### withCondition
 Syntax
@@ -64,6 +70,8 @@ The updated resource request.
 Only return resources that match the conditions.
 Multiple conditions will be combined using AND.
 
+***
+
 ### withAdditionalField
 Syntax
 ```javascript
@@ -80,6 +88,8 @@ The updated resource request.
 
 Add this field to the list of fields requested from the salesforce endpoint.
 
+***
+
 ### withAdditionalFields
 Syntax
 ```javascript
@@ -95,6 +105,8 @@ The updated resource request.
 **Description**
 
 Add these fields to the list of fields requested from the salesforce endpoint.
+
+***
 
 ### withAvailableSlotsBetween
 Syntax
@@ -116,6 +128,7 @@ Request on resources that are not fully booked between the two datetime.
 The input datetimes are interpreted in GMT
 When this is requested time-slots for the requested range are provided for each resource.
 
+***
 
 ### includeServices
 Syntax
@@ -135,6 +148,7 @@ The updated resource request.
 Also fetch the services including slot for when the services are available
 Only valid if `withAvailableSlotsBetween` has also been called.
 
+***
 
 ### getResults
 Syntax
