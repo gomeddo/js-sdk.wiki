@@ -13,9 +13,10 @@ const resourceResult = await b25.buildResourceRequest().getResults()
 
 ## Constructor
 Booker25(apiKey, environment)
+
 **Parameters**
 - `apiKey` The api key generated from the booker25 widget general settings page.
-- `environment` [Environment](#Environment) enum. What environment to connect too. Default: Environment.PRODUCTION
+- `environment` [Environment](#Environment) enum. What environment to connect too. Default: `Environment.PRODUCTION`
 
 ***
 
