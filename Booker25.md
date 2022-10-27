@@ -17,9 +17,6 @@ constructor(apiKey: string, environment?: Environment);
 - `apiKey` The api key generated from the booker25 widget general settings page.
 - `environment` What environment to connect to. Default: Environment.PRODUCTION
 
-| Method | Description |
-| --- | --- |
-| `calculatePrice(reservation)` | Calculates the pricing fields on a [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) object |
 ***
 
 ### buildResourceRequest
