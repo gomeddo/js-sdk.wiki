@@ -76,6 +76,7 @@ const resourceResult = await b25.buildResourceRequest().getResults()
 
 Environment enum allows you to connect to different environments on the widget.
 Use the value corresponding to the widget page you created your api key from.
+
 **Values**
 - ACCEPTANCE
 - STAGING
