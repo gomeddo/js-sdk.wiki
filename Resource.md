@@ -31,7 +31,7 @@ getAvailableServices()
 ```
 
 **Return value**:
-The available [Services](https://github.com/booker25/js-sdk/wiki/Services) for this resource.
+The available [Services](https://github.com/booker25/js-sdk/wiki/Service) for this resource.
 
 **Description**
 Gets the available services for this resource. Only available if withAvailableSlotsBetween, and includeServices were called.
@@ -47,7 +47,7 @@ getService(idOrName)
 - `idOrName` The name or id of the service
 
 **Return value**:
-The service or undefined if not found
+The [Service](https://github.com/booker25/js-sdk/wiki/Service) or undefined if not found
 
 **Description**
 Get the service matching the given id or name.
