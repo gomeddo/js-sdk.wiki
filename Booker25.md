@@ -19,10 +19,50 @@ constructor(apiKey: string, environment?: Environment);
 
 | Method | Description |
 | --- | --- |
-| `buildResourceRequest()` | Creates a new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) |
-| `saveReservation(reservation)` | Saves a [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) object to Salesforce |
 | `calculatePrice(reservation)` | Calculates the pricing fields on a [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) object |
+***
 
+### buildResourceRequest
+Syntax
+```javascript
+buildResourceRequest()
+```
+
+**Return value**:
+A new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) authenticated to the connection of the Booker25 object.
+
+**Description**
+Creates a new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) authenticated to the connection of the Booker25 object.
+
+***
+
+### saveReservation
+Syntax
+```javascript
+saveReservation(reservation)
+```
+**Parameters***
+- `reservation` A [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) that should be created in the connected salesforce org.
+**Return value**:
+A new [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) object with the fields of the old reservation and any newly populated or changed fields from salesforce.
+
+**Description**
+Saves a reservation with any attached objects to the salesforce org. How and if the contact/lead will be saved and linked to the reservation is dependant on the settings in the salesforce org. The contact and lead will also be duplicate checked and if an existing lead/contact was found that will be linked instead.
+
+***
+
+### calculatePrice
+Syntax
+```javascript
+calculatePrice(reservation)
+```
+**Parameters***
+- `reservation` A [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) that will be sent to saleforce and have the price calculations ran on it.
+**Return value**:
+The same [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) with the fields that the price calculation calculates populated. 
+
+**Description**
+Runs the price calculation configured in salesforce for this reservation without inserting the reservation into the database. Meant to be used to display the price of the reservation to users before creating the reservation.
 
 # Environment
 ## Example
