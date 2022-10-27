@@ -1,6 +1,6 @@
 # SObject
 ## Instance properties
-**id**: The salesforce id of the sObject.
+- **id**: The salesforce id of the sObject.
 
 ## Instance methods
 ### setCustomProperty
