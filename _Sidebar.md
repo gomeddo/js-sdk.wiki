@@ -14,3 +14,6 @@
     - [TimeSlot](https://github.com/booker25/js-sdk/wiki/TimeSlot)
     - [AvailabilityTimeSlot](https://github.com/booker25/js-sdk/wiki/AvailabilityTimeSlot)
     - [ServiceTimeSlot](https://github.com/booker25/js-sdk/wiki/ServiceTimeSlot)
+- Examples
+    - [Getting resources in a specific city of a specific type](https://github.com/booker25/js-sdk/wiki/Getting-resources-in-a-specific-city-of-a-specific-type)
+    - [Find an available resource and book a reservation and service with a contact](https://github.com/booker25/js-sdk/wiki/Find-an-available-resource-and-book-a-reservation-and-service-with-a-contact.)
