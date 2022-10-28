@@ -157,7 +157,7 @@ await getResults()
 ```
 
 **Return value**:
-A ResourceResult object with the resources matching the request.
+A [ResourceResult](https://github.com/booker25/js-sdk/wiki/ResourceResult) object with the resources matching the request.
 
 **Description**
 
