@@ -1,4 +1,6 @@
 # SObject
+Parent of all SObject objects contains methods to manipulate fields on the sObject.
+
 ## Instance properties
 - **id**: The salesforce id of the sObject.
 
