@@ -1,5 +1,4 @@
-Simple example of filtering on ancestor and type.
-
+An example on how to use a resource request to get available resources. Find a time-slot that is open. And then create a reservation in that time-slot. Adding a service and a Contact.
 ```javascript
 import Booker25 from "@booker25/sdk";
 import Contact from "@booker25/sdk/dist/cjs/s-objects/contact";
