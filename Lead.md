@@ -1,4 +1,5 @@
 # Lead
+Wrapper for the Lead SObject in salesforce.
 ## Example
 ```javascript
 const booker25Lead = new Lead('App', 'Booker25', 'info@booker25.com')
