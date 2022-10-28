@@ -1,4 +1,4 @@
-
+Simple example of filtering on ancestor and type.
 
 ```javascript
 import Booker25 from "@booker25/sdk";
