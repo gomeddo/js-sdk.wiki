@@ -18,8 +18,9 @@ Booker25(apiKey, environment)
 - `apiKey` The api key generated from the booker25 widget general settings page.
 - `environment` [Environment](#Environment) enum. What environment to connect too. Default: `Environment.PRODUCTION`
 
-***
-
+## Static properties
+- **version** The version of the sdk
+## Instance methods
 ### buildResourceRequest
 Syntax
 ```javascript
