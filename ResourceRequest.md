@@ -1,4 +1,3 @@
-# ResourceRequest
 Object that allows you to add different filters before sending a request for resources to the Booker25 salesforce Rest API.
 
 ## Example
