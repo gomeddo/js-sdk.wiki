@@ -1,4 +1,3 @@
-# ServiceReservation
 Wrapper for the service reservation SObject in salesforce.
 ## Example
 ```javascript
