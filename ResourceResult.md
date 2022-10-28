@@ -1,4 +1,5 @@
 # ResourceResult
+Object containing the results of a [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) including methods to get the individual resources.
 
 ## Example
 ```javascript
