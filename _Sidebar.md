@@ -1,3 +1,4 @@
 - Timeslots
+    - [TimeSlot](https://github.com/booker25/js-sdk/wiki/TimeSlot)
     - [AvailabilityTimeSlot](https://github.com/booker25/js-sdk/wiki/AvailabilityTimeSlot)
-    - [AvailabilityTimeSlot](https://github.com/booker25/js-sdk/wiki/AvailabilityTimeSlot)
+    - [ServiceTimeSlot](https://github.com/booker25/js-sdk/wiki/ServiceTimeSlot)
