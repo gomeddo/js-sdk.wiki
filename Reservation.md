@@ -1,4 +1,3 @@
-# Reservation
 Wrapper for the Reservation SObject in salesforce. Includes attached Lead, Contact, and Service Reservations.
 Has methods to set Lead, Contact, and Service Reservations.
 
