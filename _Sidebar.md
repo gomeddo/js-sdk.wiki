@@ -1,5 +1,6 @@
 - [Home](https://github.com/booker25/js-sdk/wiki)
 - [Booker25](https://github.com/booker25/js-sdk/wiki/Booker25)
+- [Salesforce Settings](https://github.com/booker25/js-sdk/wiki/Salesforce-Settings)
 - [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest)
 - [ResourceResult](https://github.com/booker25/js-sdk/wiki/ResourceResult)
 - SObjects
