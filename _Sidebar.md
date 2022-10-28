@@ -1,3 +1,4 @@
+- [Home](https://github.com/booker25/js-sdk/wiki)
 - [Booker25](https://github.com/booker25/js-sdk/wiki/Booker25)
 - [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest)
 - [ResourceResult](https://github.com/booker25/js-sdk/wiki/ResourceResult)
