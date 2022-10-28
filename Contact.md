@@ -1,4 +1,3 @@
-# Contact
 Wrapper for the Contact SObject in salesforce.
 ## Example
 ```javascript
