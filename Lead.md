@@ -1,4 +1,3 @@
-# Lead
 Wrapper for the Lead SObject in salesforce.
 ## Example
 ```javascript
