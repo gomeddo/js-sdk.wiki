@@ -1,4 +1,5 @@
 # Contact
+Wrapper for the Contact SObject in salesforce.
 ## Example
 ```javascript
 const booker25Contact = new Contact('App', 'Booker25', 'info@booker25.com')
