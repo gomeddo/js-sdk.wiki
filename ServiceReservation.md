@@ -1,4 +1,5 @@
 # ServiceReservation
+Wrapper for the service reservation SObject in salesforce.
 ## Example
 ```javascript
 const serviceReservation = new ServiceReservation(service, 5)
