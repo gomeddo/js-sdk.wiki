@@ -59,6 +59,20 @@ Sets the Start Datetime of the reservation in GMT.
 
 ***
 
+### getStartDatetime
+Syntax
+```javascript
+getStartDatetime()
+```
+
+**Return value**:
+This reservations start date time
+
+**Description**
+Gets the Start Datetime of the reservation in GMT.
+
+***
+
 ### setEndDatetime
 Syntax
 ```javascript
@@ -72,6 +86,20 @@ This reservation
 
 **Description**
 Sets the End Datetime of the reservation in GMT.
+
+***
+
+### getEndDatetime
+Syntax
+```javascript
+getEndDatetime()
+```
+
+**Return value**:
+This reservations end date time
+
+**Description**
+Gets the end Datetime of the reservation in GMT.
 
 ***
 
