@@ -27,3 +27,7 @@ In this case you will be using the esm module instead of the comonjs module.
     import Booker25 from "https://unpkg.com/@booker25/sdk@0.0.4/dist/esm/index.js";
 </script>
 ```
+
+## Other Setup
+- Before using the SDK make sure the Salesforce org you will be making requests to has the required Booker25 versions. See [Required package versions](https://github.com/booker25/js-sdk/wiki/Required-package-versions).
+- Check the [Salesforce settings](https://github.com/booker25/js-sdk/wiki/Salesforce-Settings) page to see if any settings need to be enabled for your use case.
