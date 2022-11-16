@@ -1,6 +1,7 @@
 - [Home](https://github.com/booker25/js-sdk/wiki)
 - [Booker25](https://github.com/booker25/js-sdk/wiki/Booker25)
 - [Salesforce Settings](https://github.com/booker25/js-sdk/wiki/Salesforce-Settings)
+- [Salesforce Permissions](https://github.com/booker25/js-sdk/wiki/Salesforce-API-User-setup)
 - [Required package versions](https://github.com/booker25/js-sdk/wiki/Required-package-versions)
 - [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest)
 - [ResourceResult](https://github.com/booker25/js-sdk/wiki/ResourceResult)
