@@ -1,4 +1,5 @@
 Object that allows for filtering based on custom fields or more complex conditionals.
+implements ConditionElement
 
 ## Example
 ```javascript
