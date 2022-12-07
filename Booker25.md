@@ -33,6 +33,20 @@ Creates a new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/Resource
 
 ***
 
+### buildReservationRequest **Coming soon**
+Syntax
+```javascript
+buildReservationRequest()
+```
+
+**Return value**:
+A new [ReservationRequest](https://github.com/booker25/js-sdk/wiki/ReservationRequest) authenticated to the connection of the Booker25 object.
+
+**Description**
+Creates a new [ReservationRequest](https://github.com/booker25/js-sdk/wiki/ReservationRequest) authenticated to the connection of the Booker25 object.
+
+***
+
 ### saveReservation
 Syntax
 ```javascript
