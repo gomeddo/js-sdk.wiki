@@ -15,6 +15,12 @@
     - [Lead](https://github.com/booker25/js-sdk/wiki/Lead)
     - [Service](https://github.com/booker25/js-sdk/wiki/Service)
     - [ServiceReservation](https://github.com/booker25/js-sdk/wiki/ServiceReservation)
+- Conditions
+    - [ConditionElement](https://github.com/booker25/js-sdk/wiki/ConditionElement)
+    - [Condition](https://github.com/booker25/js-sdk/wiki/Condition)
+    - [AndCondition](https://github.com/booker25/js-sdk/wiki/AndCondition)
+    - [OrCondition](https://github.com/booker25/js-sdk/wiki/OrCondition)
+    - [JoinCondition](https://github.com/booker25/js-sdk/wiki/JoinCondition)
 - Timeslots
     - [TimeSlot](https://github.com/booker25/js-sdk/wiki/TimeSlot)
     - [AvailabilityTimeSlot](https://github.com/booker25/js-sdk/wiki/AvailabilityTimeSlot)
