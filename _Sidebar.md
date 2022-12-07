@@ -5,6 +5,8 @@
 - [Required package versions](https://github.com/booker25/js-sdk/wiki/Required-package-versions)
 - [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest)
 - [ResourceResult](https://github.com/booker25/js-sdk/wiki/ResourceResult)
+- [ReservationRequest](https://github.com/booker25/js-sdk/wiki/ReservationRequest)
+- [ReservationResult](https://github.com/booker25/js-sdk/wiki/ReservationResult)
 - SObjects
     - [SObject](https://github.com/booker25/js-sdk/wiki/SObject)
     - [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation)
