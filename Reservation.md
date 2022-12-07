@@ -149,3 +149,57 @@ The [ServiceReservation](https://github.com/booker25/js-sdk/wiki/ServiceReservat
 
 **Description**
 Creates a service reservation and attaches it to the reservation.
+
+***
+> Note: Coming soon
+### addReservationContact
+Syntax
+```javascript
+addReservationContact(reservationContactSObject)
+```
+**Parameters**
+- `reservationContactSObject` Object representing the reservation contact to attach to the reservation. Should be a simple sObject containing fieldName: fieldValue key: value pairs.
+
+**Description**
+Adds the given reservation contact to the reservation sObject.
+
+***
+> Note: Coming soon
+### addRelatedRecord
+Syntax
+```javascript
+addRelatedRecord(relatedSObjectName, relatedSObject)
+```
+**Parameters**
+- `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in Booker25. 
+- `relatedSObject` Object representing the related sObject to attach to the reservation. Should be a simple sObject containing fieldName: fieldValue key: value pairs.
+
+**Description**
+Adds the given related record to the reservation sObject.
+
+***
+> Note: Coming soon
+### removeReservationContact
+Syntax
+```javascript
+removeReservationContact(reservationContactSObject)
+```
+**Parameters**
+- `reservationContactSObject` Object representing the reservation contact to remove from the reservation. Should have at least the Id property.
+
+**Description**
+Removes the given reservation contact from the reservation sObject.
+
+***
+> Note: Coming soon
+### removeRelatedRecord
+Syntax
+```javascript
+addRelatedRecord(relatedSObjectName, relatedSObject)
+```
+**Parameters**
+- `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in Booker25. 
+- `relatedSObject` Object representing the related sObject to remove from the reservation. Should have at least the Id property.
+
+**Description**
+Removes the given related record from the reservation sObject.
