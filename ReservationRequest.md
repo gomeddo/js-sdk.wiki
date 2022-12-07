@@ -150,6 +150,24 @@ If an Id is provided it will use that in the filter. Otherwise it will look for 
 
 ***
 
+### withReservationContacts
+Syntax
+```javascript
+withReservationContacts(reservationContactRequest)
+```
+**Parameters**:
+- `reservationContactRequest`
+The reservation contact request that describes the reservation contacts to search for.
+
+**Return value**:
+The updated reservation request.
+
+**Description**
+
+Only return reservations linked to the matching reservation contacts.
+
+***
+
 ### withResource
 Syntax
 ```javascript
