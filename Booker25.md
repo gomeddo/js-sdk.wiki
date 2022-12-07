@@ -33,7 +33,8 @@ Creates a new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/Resource
 
 ***
 
-### buildReservationRequest _Coming soon_
+> Note: Coming soon
+### buildReservationRequest
 Syntax
 ```javascript
 buildReservationRequest()
