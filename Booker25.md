@@ -63,6 +63,24 @@ Saves a reservation with any attached objects to the salesforce org. How and if 
 
 ***
 
+> Note: Coming soon
+### updateReservation
+equivalent to updateReservations([reservation])
+
+***
+
+> Note: Coming soon
+### updateReservations
+Syntax
+```javascript
+updateReservations(reservationList)
+```
+
+**Description**
+Updates a list of reservations including related sObjects. Will not create contacts or leads, only junction records and service reservations.
+
+***
+
 ### calculatePrice
 Syntax
 ```javascript
