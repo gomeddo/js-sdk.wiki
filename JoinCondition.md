@@ -1,7 +1,7 @@
 > **Note**  
 > Coming soon
 
-Object that allows for filtering based on related records.
+Object that allows for filtering based on related records. Implements [ConditionElement]
 
 ## Example
 ```javascript
