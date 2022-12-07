@@ -76,6 +76,120 @@ Only return reservations with the specified statuses
 
 ***
 
+### withEndDatetimeAfter
+Syntax
+```javascript
+withEndDatetimeAfter(date)
+```
+**Parameters**:
+- `date`
+JS Date object
+
+**Return value**:
+The updated reservation request.
+
+**Description**
+
+Filter reservations to only include reservations that end after the given date (GMT)
+
+***
+
+### withStartDatetimeBefore
+Syntax
+```javascript
+withStartDatetimeBefore(date)
+```
+**Parameters**:
+- `date`
+JS Date object
+
+**Return value**:
+The updated reservation request.
+
+**Description**
+
+Filter reservations to only include reservations that start before the given date (GMT)
+
+***
+
+### withLead
+Syntax
+```javascript
+withLead(lead)
+```
+**Parameters**:
+- `lead`
+A Lead object either with an Id or with other fields.
+
+**Return value**:
+The updated reservation request.
+
+**Description**
+
+Only return reservations linked to this lead.
+If an Id is provided it will use that in the filter. Otherwise it will look for reservations that are linked to a lead that match the fields provided.
+
+***
+
+### withContact
+Syntax
+```javascript
+withContact(contact)
+```
+**Parameters**:
+- `contact`
+A Contact object either with an Id or with other fields.
+
+**Return value**:
+The updated reservation request.
+
+**Description**
+
+Only return reservations linked to this contact.
+If an Id is provided it will use that in the filter. Otherwise it will look for reservations that are linked to a contact that match the fields provided.
+
+***
+
+### withResource
+Syntax
+```javascript
+withResource(resource)
+```
+**Parameters**:
+- `resource`
+A Resource object either with an Id or with other fields.
+
+**Return value**:
+The updated reservation request.
+
+**Description**
+
+Only return reservations linked to this resource.
+If an Id is provided it will use that in the filter. Otherwise it will look for reservations that are linked to a resource that match the fields provided.
+
+***
+
+### withCondition
+Syntax
+```javascript
+withCondition(conditionObject1)
+withCondition(conditionObject1, conditionObject2)
+withCondition(conditionObject1, conditionObject2, /* … ,*/ conditionObjectN)
+```
+**Parameters**:
+- `conditionObjectN`
+The condition(s) you want to filter on. Of type Condition.
+
+**Return value**:
+The updated reservation request.
+
+**Description**
+
+Only return reservation that match the conditions.
+Multiple conditions will be combined using AND.
+
+***
+
 ### includeAdditionalField
 Syntax
 ```javascript
