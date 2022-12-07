@@ -1,4 +1,4 @@
-Object that allows for filtering based on custom fields or more complex conditionals. implements [ConditionElement](https://github.com/booker25/js-sdk/wiki/ConditionElement).
+Object that allows for filtering based on custom fields or more complex conditionals. Implements [ConditionElement](https://github.com/booker25/js-sdk/wiki/ConditionElement).
 
 ## Example
 ```javascript
