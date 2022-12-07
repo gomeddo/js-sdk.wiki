@@ -31,3 +31,4 @@ In this case you will be using the esm module instead of the comonjs module.
 ## Other Setup
 - Before using the SDK make sure the Salesforce org you will be making requests to has the required Booker25 versions. See [Required package versions](https://github.com/booker25/js-sdk/wiki/Required-package-versions).
 - Check the [Salesforce settings](https://github.com/booker25/js-sdk/wiki/Salesforce-Settings) page to see if any settings need to be enabled for your use case.
+- Check the [Salesforce Permissions](https://github.com/booker25/js-sdk/wiki/Salesforce-API-User-setup) page to create a dedicated API user to connect the sdk to your salesforce org. With no more permissions than are required for your use case.
