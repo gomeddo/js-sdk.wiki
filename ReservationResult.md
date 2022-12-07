@@ -1,3 +1,7 @@
+> **Note**  
+> Coming soon
+
+
 Object containing the results of a [ReservationRequest](https://github.com/booker25/js-sdk/wiki/ReservationRequest) including methods to get the individual reservations.
 
 ## Example
