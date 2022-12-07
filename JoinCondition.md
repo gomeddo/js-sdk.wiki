@@ -1,7 +1,7 @@
 > **Note**  
 > Coming soon
 
-Object that allows for filtering based on related records. Implements [ConditionElement]
+Object that allows for filtering based on related records. Implements [ConditionElement](https://github.com/booker25/js-sdk/wiki/ConditionElement).
 
 ## Example
 ```javascript
