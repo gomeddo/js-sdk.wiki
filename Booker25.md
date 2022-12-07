@@ -81,6 +81,24 @@ Updates a list of reservations including related sObjects. Will not create conta
 
 ***
 
+> Note: Coming soon
+### deleteReservation
+equivalent to deleteReservations([reservation])
+
+***
+
+> Note: Coming soon
+### deleteReservations
+Syntax
+```javascript
+deleteReservations(reservationList)
+```
+
+**Description**
+Deletes a reservation including junction sObjects and service reservations.
+
+***
+
 ### calculatePrice
 Syntax
 ```javascript
