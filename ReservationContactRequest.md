@@ -1,6 +1,3 @@
-> **Note**  
-> Coming soon
-
 Object used to filter reservations on just reservations that have reservation contacts that match this request. Can't be used to retrieve reservation contacts.
 
 ## Example
