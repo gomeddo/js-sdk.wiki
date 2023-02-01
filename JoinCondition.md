@@ -1,6 +1,3 @@
-> **Note**  
-> Coming soon
-
 Object that allows for filtering based on related records. Implements [ConditionElement](https://github.com/GoMeddo/js-sdk/wiki/ConditionElement).
 
 ## Example
