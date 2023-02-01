@@ -1,7 +1,7 @@
 Wrapper for the Lead SObject in salesforce.
 ## Example
 ```javascript
-const booker25Lead = new Lead('App', 'Booker25', 'info@booker25.com')
+const goMeddo = new Lead('App', 'GoMeddo', 'info@gomeddo.com')
 ```
 ## Constructor
 Lead(firstName, lastName, email)
@@ -12,6 +12,6 @@ Lead(firstName, lastName, email)
 - `email` The email address of the lead.
 
 ## Instance properties
-Inherits properties from its parent, [SObject](https://github.com/booker25/js-sdk/wiki/SObject).
+Inherits properties from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
 ## Instance methods
-Inherits methods from its parent, [SObject](https://github.com/booker25/js-sdk/wiki/SObject).
+Inherits methods from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
