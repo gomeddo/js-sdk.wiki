@@ -72,10 +72,10 @@ Multiple conditions will be combined using AND.
 
 ***
 
-### withAdditionalField
+### includeAdditionalField
 Syntax
 ```javascript
-withAdditionalField(fieldname)
+includeAdditionalField(fieldname)
 ```
 **Parameters**:
 - `fieldname`
@@ -90,10 +90,10 @@ Add this field to the list of fields requested from the salesforce endpoint.
 
 ***
 
-### withAdditionalFields
+### includeAdditionalFields
 Syntax
 ```javascript
-withAdditionalFields(fieldnameList)
+includeAdditionalFields(fieldnameList)
 ```
 **Parameters**:
 - `fieldnameList`
