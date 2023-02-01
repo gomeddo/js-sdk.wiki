@@ -154,7 +154,7 @@ linkedToReservationContacts()
 ```
 
 **Return value**:
-A ReservationContactRequest that can then be used to add conditions to the reservation contacts you want to search for.
+A [ReservationContactRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactRequest) that can then be used to add conditions to the reservation contacts you want to search for.
 
 **Description**
 
