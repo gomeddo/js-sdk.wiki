@@ -33,7 +33,6 @@ Creates a new [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceR
 
 ***
 
-> Note: Coming soon
 ### buildReservationRequest
 Syntax
 ```javascript
@@ -63,13 +62,11 @@ Saves a reservation with any attached objects to the salesforce org. How and if 
 
 ***
 
-> Note: Coming soon
 ### updateReservation
 equivalent to updateReservations([reservation])
 
 ***
 
-> Note: Coming soon
 ### updateReservations
 Syntax
 ```javascript
@@ -81,13 +78,11 @@ Updates a list of reservations including related sObjects. Will not create conta
 
 ***
 
-> Note: Coming soon
 ### deleteReservation
 equivalent to deleteReservations([reservation])
 
 ***
 
-> Note: Coming soon
 ### deleteReservations
 Syntax
 ```javascript
