@@ -1,10 +1,10 @@
 Simple example of using the resource request to filter on parent and type.
 
 ```javascript
-import Booker25 from "@booker25/sdk";
+import GoMeddo from "@gomeddo/sdk";
 
-// Create a new Booker25 object
-const b25 = new Booker25(apiKey)
+// Create a new GoMeddo object
+const b25 = new GoMeddo(apiKey)
 // Id of the resource Amsterdam that is assumed
 // to be the ancestor resource for all the resources in Amsterdam
 const amsterdamResourceId = 'amsterdamResourceId'
