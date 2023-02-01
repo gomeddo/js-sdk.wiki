@@ -1,4 +1,4 @@
-Object that allows for the combining of different conditions with AND. Implements [ConditionElement](https://github.com/booker25/js-sdk/wiki/ConditionElement).
+Object that allows for the combining of different conditions with AND. Implements [ConditionElement](https://github.com/GoMeddo/js-sdk/wiki/ConditionElement).
 
 ## Example
 ```javascript
@@ -11,4 +11,4 @@ const andCondition = new AndCondition([upperBound, lowerBound])
 AndCondition(conditionElements)
 
 **Parameters**
-- `conditionElements` The condition elements to combine. Entries have to implement [ConditionElement](https://github.com/booker25/js-sdk/wiki/ConditionElement).
+- `conditionElements` The condition elements to combine. Entries have to implement [ConditionElement](https://github.com/GoMeddo/js-sdk/wiki/ConditionElement).
