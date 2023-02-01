@@ -1,4 +1,4 @@
-Object containing the results of a [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) including methods to get the individual resources.
+Object containing the results of a [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceRequest) including methods to get the individual resources.
 
 ## Example
 ```javascript
@@ -51,4 +51,4 @@ getResource(idOrName)
 The id of name of the resource you want to receive
 
 **Return value**:
-The [Resource](https://github.com/booker25/js-sdk/wiki/Resource) matching the id of name.
+The [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource) matching the id of name.
