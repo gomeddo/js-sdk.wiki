@@ -2,7 +2,7 @@
 > Coming soon
 
 
-Object containing the results of a [ReservationRequest](https://github.com/booker25/js-sdk/wiki/ReservationRequest) including methods to get the individual reservations.
+Object containing the results of a [ReservationRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationRequest) including methods to get the individual reservations.
 
 ## Example
 ```javascript
@@ -51,7 +51,7 @@ getReservation(idOrName)
 The id of name of the reservation you want to receive
 
 **Return value**:
-The [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) matching the id of name.
+The [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) matching the id of name.
 
 ***
 
@@ -62,4 +62,4 @@ getReservations()
 ```
 
 **Return value**:
-A list of all [Reservations](https://github.com/booker25/js-sdk/wiki/Reservation).
+A list of all [Reservations](https://github.com/GoMeddo/js-sdk/wiki/Reservation).
