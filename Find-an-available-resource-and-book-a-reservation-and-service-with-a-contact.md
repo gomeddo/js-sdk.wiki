@@ -1,11 +1,8 @@
 An example on how to use a resource request to get available resources. Find a time-slot that is open. And then create a reservation in that time-slot. Adding a service and a Contact.
 ```javascript
-import Booker25 from "@booker25/sdk";
-import Contact from "@booker25/sdk/dist/cjs/s-objects/contact";
-import Reservation from "@booker25/sdk/dist/cjs/s-objects/reservation";
-import { AvailabilitySlotType } from "@booker25/sdk/dist/cjs/time-slots/availability-time-slot";
+import GoMeddo, { Contact, Reservation, AvailabilitySlotType } from "@gomeddo/sdk";
 
-const b25 = new Booker25(apiKey)
+const b25 = new GoMeddo(apiKey)
 const startOfRange = new Date(Date.UTC(2022, 0, 1, 0, 0, 0, 0))
 const endOfRange = new Date(Date.UTC(2022, 0, 2, 0, 0, 0, 0))
 const resourceResult = await b25.buildResourceRequest()
@@ -41,7 +38,7 @@ for (const resourceId of resourceResult.getResourceIds()) {
 
 // Add a contact to the reservation
 const userFirstName = 'App'
-const userLastName = 'Booker25'
+const userLastName = 'GoMeddo'
 const userEmail = 'example@example.com'
 reservation.setContact(new Contact(userFirstName, userLastName, userEmail))
 
