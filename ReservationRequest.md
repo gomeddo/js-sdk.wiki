@@ -1,6 +1,3 @@
-> **Note**  
-> Coming soon
-
 Object that allows you to add different filters before sending a request for reservations to the GoMeddo salesforce Rest API.
 
 ## Example
