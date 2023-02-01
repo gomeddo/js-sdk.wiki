@@ -1,4 +1,4 @@
-Object that allows you to add different filters before sending a request for resources to the Booker25 salesforce Rest API.
+Object that allows you to add different filters before sending a request for resources to the GoMeddo salesforce Rest API.
 
 ## Example
 ```javascript
@@ -157,8 +157,8 @@ await getResults()
 ```
 
 **Return value**:
-A [ResourceResult](https://github.com/booker25/js-sdk/wiki/ResourceResult) object with the resources matching the request.
+A [ResourceResult](https://github.com/GoMeddo/js-sdk/wiki/ResourceResult) object with the resources matching the request.
 
 **Description**
 
-`async` Calls the booker25 APIs to construct the requested resources.
+`async` Calls the GoMeddo APIs to construct the requested resources.
