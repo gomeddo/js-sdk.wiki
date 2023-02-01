@@ -7,6 +7,7 @@
 - [ResourceResult](https://github.com/GoMeddo/js-sdk/wiki/ResourceResult)
 - [ReservationRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationRequest)
 - [ReservationResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationResult)
+- [ReservationContactRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactRequest)
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
     - [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation)
