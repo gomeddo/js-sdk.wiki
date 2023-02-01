@@ -141,7 +141,7 @@ Syntax
 addService(service, quantity)
 ```
 **Parameters**
-- `service` The[Service](https://github.com/GoMeddo/js-sdk/wiki/Service) to attach to the reservation.
+- `service` The [Service](https://github.com/GoMeddo/js-sdk/wiki/Service) to attach to the reservation.
 - `quantity` The quantity that you want to reserve with this reservation
 
 **Return value**:
@@ -151,20 +151,19 @@ The [ServiceReservation](https://github.com/GoMeddo/js-sdk/wiki/ServiceReservati
 Creates a service reservation and attaches it to the reservation.
 
 ***
-> Note: Coming soon
+
 ### addReservationContact
 Syntax
 ```javascript
 addReservationContact(reservationContactSObject)
 ```
 **Parameters**
-- `reservationContactSObject` Object representing the reservation contact to attach to the reservation. Should be a simple sObject containing fieldName: fieldValue key: value pairs.
+- `reservationContactSObject` [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject) representing the reservation contact to attach to the reservation. Fields can be set on the [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
 
 **Description**
 Adds the given reservation contact to the reservation sObject.
 
 ***
-> Note: Coming soon
 ### addRelatedRecord
 Syntax
 ```javascript
@@ -172,26 +171,24 @@ addRelatedRecord(relatedSObjectName, relatedSObject)
 ```
 **Parameters**
 - `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in GoMeddo. 
-- `relatedSObject` Object representing the related sObject to attach to the reservation. Should be a simple sObject containing fieldName: fieldValue key: value pairs.
+- `relatedSObject` [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject) representing the related sObject to attach to the reservation. Fields can be set on the [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
 
 **Description**
 Adds the given related record to the reservation sObject.
 
 ***
-> Note: Coming soon
 ### removeReservationContact
 Syntax
 ```javascript
 removeReservationContact(reservationContactSObject)
 ```
 **Parameters**
-- `reservationContactSObject` Object representing the reservation contact to remove from the reservation. Should have at least the Id property.
+- `reservationContactSObject` [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject) representing the reservation contact to remove from the reservation. Should have at least the id property set.
 
 **Description**
 Removes the given reservation contact from the reservation sObject.
 
 ***
-> Note: Coming soon
 ### removeRelatedRecord
 Syntax
 ```javascript
@@ -199,7 +196,7 @@ addRelatedRecord(relatedSObjectName, relatedSObject)
 ```
 **Parameters**
 - `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in GoMeddo. 
-- `relatedSObject` Object representing the related sObject to remove from the reservation. Should have at least the Id property.
+- `relatedSObject` [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject) representing the related sObject to remove from the reservation. Should have at least the id property set.
 
 **Description**
 Removes the given related record from the reservation sObject.
