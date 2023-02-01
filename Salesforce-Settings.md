@@ -1,4 +1,4 @@
-## Booker25 System Settings
+## GoMeddo System Settings
 These setting can be accessed in the following way.
 1. Go to Setup
 2. Search for Custom Settings
