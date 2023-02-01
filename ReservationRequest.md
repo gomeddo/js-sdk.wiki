@@ -147,17 +147,14 @@ If an Id is provided it will use that in the filter. Otherwise it will look for 
 
 ***
 
-### withReservationContacts
+### linkedToReservationContacts
 Syntax
 ```javascript
-withReservationContacts(reservationContactRequest)
+linkedToReservationContacts()
 ```
-**Parameters**:
-- `reservationContactRequest`
-The reservation contact request that describes the reservation contacts to search for.
 
 **Return value**:
-The updated reservation request.
+A ReservationContactRequest that can then be used to add conditions to the reservation contacts you want to search for.
 
 **Description**
 
