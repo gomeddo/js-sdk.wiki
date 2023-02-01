@@ -1,7 +1,7 @@
 Wrapper for the Contact SObject in salesforce.
 ## Example
 ```javascript
-const booker25Contact = new Contact('App', 'Booker25', 'info@booker25.com')
+const goMeddoContact = new Contact('App', 'GoMeddo', 'info@gomeddo.com')
 ```
 ## Constructor
 Contact(firstName, lastName, email)
@@ -12,6 +12,6 @@ Contact(firstName, lastName, email)
 - `email` The email address of the contact.
 
 ## Instance properties
-Inherits properties from its parent, [SObject](https://github.com/booker25/js-sdk/wiki/SObject).
+Inherits properties from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
 ## Instance methods
-Inherits methods from its parent, [SObject](https://github.com/booker25/js-sdk/wiki/SObject).
+Inherits methods from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
