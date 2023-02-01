@@ -9,18 +9,18 @@ const reservation = new Reservation()
 Reservation()
 
 ## Instance properties
-Inherits properties from its parent, [SObject](https://github.com/booker25/js-sdk/wiki/SObject).
-- **serviceReservations**: A list of [ServiceReservation](https://github.com/booker25/js-sdk/wiki/ServiceReservation) that have been added to this reservation.
+Inherits properties from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
+- **serviceReservations**: A list of [ServiceReservation](https://github.com/GoMeddo/js-sdk/wiki/ServiceReservation) that have been added to this reservation.
 
 ## Instance methods
-Inherits methods from its parent, [SObject](https://github.com/booker25/js-sdk/wiki/SObject).
+Inherits methods from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
 ### setResource
 Syntax
 ```javascript
 setResource(resource)
 ```
 **Parameters**
-- `resource` The [Resource](https://github.com/booker25/js-sdk/wiki/Resource) to attach this reservation to.
+- `resource` The [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource) to attach this reservation to.
 
 **Return value**:
 This reservation
@@ -36,10 +36,10 @@ Syntax
 getResource()
 ```
 **Return value**:
-The [Resource](https://github.com/booker25/js-sdk/wiki/Resource) of the reservation.
+The [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource) of the reservation.
 
 **Description**
-Gets the currently set [Resource](https://github.com/booker25/js-sdk/wiki/Resource) of the reservation
+Gets the currently set [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource) of the reservation
 
 ***
 
@@ -109,7 +109,7 @@ Syntax
 setContact(contact)
 ```
 **Parameters**
-- `contact` The[Contact](https://github.com/booker25/js-sdk/wiki/Contact) to attach to the reservation.
+- `contact` The[Contact](https://github.com/GoMeddo/js-sdk/wiki/Contact) to attach to the reservation.
 
 **Return value**:
 This reservation
@@ -125,7 +125,7 @@ Syntax
 setLead(lead)
 ```
 **Parameters**
-- `lead` The[Lead](https://github.com/booker25/js-sdk/wiki/Lead) to attach to the reservation.
+- `lead` The[Lead](https://github.com/GoMeddo/js-sdk/wiki/Lead) to attach to the reservation.
 
 **Return value**:
 This reservation
@@ -141,11 +141,11 @@ Syntax
 addService(service, quantity)
 ```
 **Parameters**
-- `service` The[Service](https://github.com/booker25/js-sdk/wiki/Service) to attach to the reservation.
+- `service` The[Service](https://github.com/GoMeddo/js-sdk/wiki/Service) to attach to the reservation.
 - `quantity` The quantity that you want to reserve with this reservation
 
 **Return value**:
-The [ServiceReservation](https://github.com/booker25/js-sdk/wiki/ServiceReservation) that has been attached to the reservation.
+The [ServiceReservation](https://github.com/GoMeddo/js-sdk/wiki/ServiceReservation) that has been attached to the reservation.
 
 **Description**
 Creates a service reservation and attaches it to the reservation.
@@ -171,7 +171,7 @@ Syntax
 addRelatedRecord(relatedSObjectName, relatedSObject)
 ```
 **Parameters**
-- `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in Booker25. 
+- `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in GoMeddo. 
 - `relatedSObject` Object representing the related sObject to attach to the reservation. Should be a simple sObject containing fieldName: fieldValue key: value pairs.
 
 **Description**
@@ -198,7 +198,7 @@ Syntax
 addRelatedRecord(relatedSObjectName, relatedSObject)
 ```
 **Parameters**
-- `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in Booker25. 
+- `relatedSObjectName` Salesforce API name of the related sObject. sObject has to be a junction configured in GoMeddo. 
 - `relatedSObject` Object representing the related sObject to remove from the reservation. Should have at least the Id property.
 
 **Description**
