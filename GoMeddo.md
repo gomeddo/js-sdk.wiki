@@ -1,19 +1,19 @@
-The main object of the Booker25 SDK. This object is constructed to establish the connection with the Salesforce org through the widget proxy.
+The main object of the GoMeddo SDK. This object is constructed to establish the connection with the Salesforce org through the widget proxy.
 
 ## Example
 
 ```javascript
-import Booker25 from "@booker25/sdk"
+import GoMeddo from "@gomeddo/sdk"
 
-const b25 = new Booker25('<api key>')
+const b25 = new GoMeddo('<api key>')
 const resourceResult = await b25.buildResourceRequest().getResults()
 ```
 
 ## Constructor
-Booker25(apiKey, environment)
+GoMeddo(apiKey, environment)
 
 **Parameters**
-- `apiKey` The api key generated from the booker25 widget general settings page.
+- `apiKey` The api key generated from the GoMeddo widget general settings page.
 - `environment` [Environment](#Environment) enum. What environment to connect too. Default: `Environment.PRODUCTION`
 
 ## Static properties
@@ -26,10 +26,10 @@ buildResourceRequest()
 ```
 
 **Return value**:
-A new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) authenticated to the connection of the Booker25 object.
+A new [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceRequest) authenticated to the connection of the GoMeddo object.
 
 **Description**
-Creates a new [ResourceRequest](https://github.com/booker25/js-sdk/wiki/ResourceRequest) authenticated to the connection of the Booker25 object.
+Creates a new [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceRequest) authenticated to the connection of the GoMeddo object.
 
 ***
 
@@ -41,10 +41,10 @@ buildReservationRequest()
 ```
 
 **Return value**:
-A new [ReservationRequest](https://github.com/booker25/js-sdk/wiki/ReservationRequest) authenticated to the connection of the Booker25 object.
+A new [ReservationRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationRequest) authenticated to the connection of the GoMeddo object.
 
 **Description**
-Creates a new [ReservationRequest](https://github.com/booker25/js-sdk/wiki/ReservationRequest) authenticated to the connection of the Booker25 object.
+Creates a new [ReservationRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationRequest) authenticated to the connection of the GoMeddo object.
 
 ***
 
@@ -54,9 +54,9 @@ Syntax
 saveReservation(reservation)
 ```
 **Parameters***
-- `reservation` A [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) that should be created in the connected salesforce org.
+- `reservation` A [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) that should be created in the connected salesforce org.
 **Return value**:
-A new [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) object with the fields of the old reservation and any newly populated or changed fields from salesforce.
+A new [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) object with the fields of the old reservation and any newly populated or changed fields from salesforce.
 
 **Description**
 Saves a reservation with any attached objects to the salesforce org. How and if the contact/lead will be saved and linked to the reservation is dependant on the settings in the salesforce org. The contact and lead will also be duplicate checked and if an existing lead/contact was found that will be linked instead.
@@ -105,9 +105,9 @@ Syntax
 calculatePrice(reservation)
 ```
 **Parameters***
-- `reservation` A [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) that will be sent to saleforce and have the price calculations ran on it.
+- `reservation` A [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) that will be sent to saleforce and have the price calculations ran on it.
 **Return value**:
-The same [Reservation](https://github.com/booker25/js-sdk/wiki/Reservation) with the fields that the price calculation calculates populated. 
+The same [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) with the fields that the price calculation calculates populated. 
 
 **Description**
 Runs the price calculation configured in salesforce for this reservation without inserting the reservation into the database. Meant to be used to display the price of the reservation to users before creating the reservation.
@@ -116,9 +116,9 @@ Runs the price calculation configured in salesforce for this reservation without
 ## Example
 
 ```javascript
-import Booker25 { Environment } from "@booker25/sdk"
+import GoMeddo { Environment } from "@gomeddo/sdk"
 
-const b25 = new Booker25('<api key>', Environment.ACCEPTANCE)
+const b25 = new GoMeddo('<api key>', Environment.ACCEPTANCE)
 const resourceResult = await b25.buildResourceRequest().getResults()
 ```
 
