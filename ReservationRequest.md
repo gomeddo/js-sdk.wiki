@@ -1,7 +1,7 @@
 > **Note**  
 > Coming soon
 
-Object that allows you to add different filters before sending a request for reservations to the Booker25 salesforce Rest API.
+Object that allows you to add different filters before sending a request for reservations to the GoMeddo salesforce Rest API.
 
 ## Example
 ```javascript
@@ -9,7 +9,7 @@ const reservationResult = b25.buildReservationRequest()
    .includeAllResourcesAt(sfId1, sfId2)
    .withType('Event')
    .withStatus('Completed')
-   .withContact(new Contact('Booker25', 'App', 'example@example.com'))
+   .withContact(new Contact('GoMeddo', 'App', 'example@example.com'))
    .withEndDatetimeAfter(new Date())
    .getResults()
 ```
@@ -251,8 +251,8 @@ await getResults()
 ```
 
 **Return value**:
-A [ReservationResult](https://github.com/booker25/js-sdk/wiki/ReservationResult) object with the reservations matching the request.
+A [ReservationResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationResult) object with the reservations matching the request.
 
 **Description**
 
-`async` Calls the booker25 APIs to construct the requested reservations.
+`async` Calls the GoMeddo APIs to construct the requested reservations.
