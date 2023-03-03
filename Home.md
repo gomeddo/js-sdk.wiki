@@ -7,7 +7,10 @@ To do this the SDK provides helper objects and methods that allow you to:
 2. Find resource records that are available in a time-range and the timeslots those resource are available for.
 3. See what and when services are available for each resource.
 4. Create a reservation with an attached lead/contact and service reservations.
-5. Run the GoMeddo price calculation you configured without inserting the reservation.
+5. Find reservation records matching certain conditions.
+6. Update reservation records and child records.
+7. Delete reservation records and child records.
+8. Run the GoMeddo price calculation you configured without inserting the reservation.
 
 In this wiki you will find the technical documentation explaining the different objects and methods in the SDK.
 
