@@ -11,7 +11,7 @@ const resourceResult = b25.buildResourceRequest()
 
 ***
 
-> For this method to return child resources the conditions need to also match the parent otherwise no record are returned.
+> For this method to return child resources the conditions need to also match the parent otherwise no records are returned.
 ### includeAllResourcesAt
 Syntax
 ```javascript
@@ -32,6 +32,7 @@ Filter for all resources passed through and all children of those resources.
 
 ***
 
+> Multiple types are currently combined using an and condition so no records will be returned if this method is used with multiple ids. 
 ### withType
 Syntax
 ```javascript
