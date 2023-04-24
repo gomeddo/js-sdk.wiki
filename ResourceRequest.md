@@ -11,6 +11,7 @@ const resourceResult = b25.buildResourceRequest()
 
 ***
 
+> For this method to return child resources the conditions need to also match the parent otherwise no record are returned.
 ### includeAllResourcesAt
 Syntax
 ```javascript
