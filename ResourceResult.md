@@ -2,7 +2,7 @@ Object containing the results of a [ResourceRequest](https://github.com/GoMeddo/
 
 ## Example
 ```javascript
-const resourceResult = b25.buildResourceRequest()
+const resourceResult = gm.buildResourceRequest()
    .includeAllResourcesAt(sfId1, sfId2)
    .withType(sfTypeId)
    .withAvailableSlotsBetween(startDatetime, endDatetime)
