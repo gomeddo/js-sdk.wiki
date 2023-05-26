@@ -113,8 +113,8 @@ Runs the price calculation configured in salesforce for this reservation without
 ```javascript
 import GoMeddo { Environment } from "@gomeddo/sdk"
 
-const b25 = new GoMeddo('<api key>', Environment.ACCEPTANCE)
-const resourceResult = await b25.buildResourceRequest().getResults()
+const gm = new GoMeddo('<api key>', Environment.ACCEPTANCE)
+const resourceResult = await gm.buildResourceRequest().getResults()
 ```
 
 **Description**
