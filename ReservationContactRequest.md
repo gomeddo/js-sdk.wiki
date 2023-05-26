@@ -4,7 +4,7 @@ Object used to filter reservations on just reservations that have reservation co
 ```javascript
 const reservationContactRequest = new ReservationContactRequest()
     .withToContact(contact)
-const reservationRequest = b25.buildReservationRequest()
+const reservationRequest = gm.buildReservationRequest()
     .withReservationContacts(reservationContactRequest)
 ```
 
