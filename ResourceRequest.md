@@ -2,7 +2,7 @@ Object that allows you to add different filters before sending a request for res
 
 ## Example
 ```javascript
-const resourceResult = b25.buildResourceRequest()
+const resourceResult = gm.buildResourceRequest()
    .includeAllResourcesAt(sfId1, sfId2)
    .withType(sfTypeId)
    .withAvailableSlotsBetween(startDatetime, endDatetime)
