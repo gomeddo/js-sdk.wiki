@@ -5,8 +5,8 @@ The main object of the GoMeddo SDK. This object is constructed to establish the 
 ```javascript
 import GoMeddo from "@gomeddo/sdk"
 
-const b25 = new GoMeddo('<api key>')
-const resourceResult = await b25.buildResourceRequest().getResults()
+const gm = new GoMeddo('<api key>')
+const resourceResult = await gm.buildResourceRequest().getResults()
 ```
 
 ## Constructor
