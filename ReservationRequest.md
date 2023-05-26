@@ -2,7 +2,7 @@ Object that allows you to add different filters before sending a request for res
 
 ## Example
 ```javascript
-const reservationResult = b25.buildReservationRequest()
+const reservationResult = gm.buildReservationRequest()
    .includeAllResourcesAt(sfId1, sfId2)
    .withType('Event')
    .withStatus('Completed')
