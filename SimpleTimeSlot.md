@@ -1,0 +1,1 @@
+Inherits methods from its parent, [TimeSlot](https://github.com/GoMeddo/js-sdk/wiki/TimeSlot).
