@@ -16,3 +16,17 @@ The [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTi
 
 **Description**
 Gets raw the time-slots for this dimension record. Only available if withAvailableSlotsBetween was called.
+
+***
+
+### getTimeSlots
+Syntax
+```javascript
+getTimeSlots()
+```
+
+**Return value**:
+The [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot) for this dimension record.
+
+**Description**
+Gets raw the time-slots for this dimension record. Only available if withAvailableSlotsBetween was called.
