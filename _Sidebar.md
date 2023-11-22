@@ -13,6 +13,7 @@
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
     - [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation)
+    - [DimensionRecord](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecord)
     - [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource)
     - [Contact](https://github.com/GoMeddo/js-sdk/wiki/Contact)
     - [Lead](https://github.com/GoMeddo/js-sdk/wiki/Lead)
