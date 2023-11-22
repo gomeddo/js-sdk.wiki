@@ -5,14 +5,17 @@ Inherits properties from its parent, [SObject](https://github.com/GoMeddo/js-sdk
 
 ## Instance methods
 Inherits methods from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
-### getTimeSlots
+### generateDimensionRecordTimeSlots
 Syntax
 ```javascript
-getTimeSlots()
+generateDimensionRecordTimeSlots()
 ```
+**Parameters**:
+- `config `
+The [TimeSlotConfiguration](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotConfiguration) to use to generate the timeslots.
 
 **Return value**:
-The [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot) for this dimension record.
+The [SimpleTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/SimpleTimeSlot) for this dimension record.
 
 **Description**
 Gets raw the time-slots for this dimension record. Only available if withAvailableSlotsBetween was called.
