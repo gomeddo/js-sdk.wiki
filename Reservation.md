@@ -13,7 +13,7 @@ Inherits properties from its parent, [SObject](https://github.com/GoMeddo/js-sdk
 - **serviceReservations**: A list of [ServiceReservation](https://github.com/GoMeddo/js-sdk/wiki/ServiceReservation) that have been added to this reservation.
 
 ## Instance methods
-Inherits methods from its parent, [DimensionRecordResult](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordResult).
+Inherits methods from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
 ### setResource
 Syntax
 ```javascript
