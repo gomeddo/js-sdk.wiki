@@ -26,6 +26,7 @@
     - [JoinCondition](https://github.com/GoMeddo/js-sdk/wiki/JoinCondition)
 - Timeslots
     - [TimeSlot](https://github.com/GoMeddo/js-sdk/wiki/TimeSlot)
+    - [SimpleTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/SimpleTimeSlot)
     - [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot)
     - [ServiceTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ServiceTimeSlot)
 - Examples
