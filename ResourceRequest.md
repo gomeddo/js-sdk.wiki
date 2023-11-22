@@ -10,7 +10,8 @@ const resourceResult = gm.buildResourceRequest()
 ```
 
 ***
-
+## Instance methods
+Inherits methods from its parent, [DimensionRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordRequest).
 > For this method to return child resources the conditions need to also match the parent otherwise no records are returned.
 ### includeAllResourcesAt
 Syntax
