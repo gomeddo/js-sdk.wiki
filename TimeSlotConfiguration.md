@@ -16,4 +16,9 @@ TimeSlotConfiguration(config)
 
 **Parameters**
 - `config` The configuration of this TimeSlotConfiguration.
-    - test
+    - `slotDuration` The duration of the slots in minutes.
+    - `slotBoundary` (optional) The number of minutes that a slot boundary should fall on. (see full explanation below)
+    - `slotSpacing` (optional) The number of minutes between the start times of slots. Defaults to `slotDuration`.
+    - `start` (optional) The Date the first slot should start at.
+    - `end` (optional)
+    
