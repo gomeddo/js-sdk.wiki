@@ -1,27 +1,13 @@
 Resource object representing a resource in the salesforce org. Including time-slots on when the resource is available and services and whether they are available or not. The [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot) data and services will only be available if they were requested with the [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceRequest).
 ## Instance properties
-Inherits properties from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
-- **name** The name of the resource
+Inherits properties from its parent, [DimensionRecord](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecord).
 - **parentId** The id of the parent resource
 - **parent** The parent [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource).
 - **children** A list of child [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource). 
 - **services** A Map<string, [Service](https://github.com/GoMeddo/js-sdk/wiki/Service)> services mapped by id.
 
 ## Instance methods
-Inherits methods from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject).
-### getTimeSlots
-Syntax
-```javascript
-getTimeSlots()
-```
-
-**Return value**:
-The [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot) for this resource.
-
-**Description**
-Gets the time-slots for this resource. Only available if withAvailableSlotsBetween was called.
-
-***
+Inherits methods from its parent, [DimensionRecord](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecord).
 
 ### getAvailableServices
 Syntax
