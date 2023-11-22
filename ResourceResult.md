@@ -11,6 +11,9 @@ const resourceResult = gm.buildResourceRequest()
 
 ***
 
+## Instance methods
+Inherits methods from its parent, [DimensionRecordResult](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordResult).
+
 ### numberOfresources
 Syntax
 ```javascript
