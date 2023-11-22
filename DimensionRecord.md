@@ -16,10 +16,10 @@ generateDimensionRecordTimeSlots(config);
 The [TimeSlotConfiguration](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotConfiguration) to use to generate the timeslots.
 
 **Return value**:
-The [SimpleTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/SimpleTimeSlot) for this dimension record.
+The [SimpleTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/SimpleTimeSlot) for this dimension record and config.
 
 **Description**
-Gets raw the time-slots for this dimension record. Only available if withAvailableSlotsBetween was called.
+Use the data from getTimeSlots to generate simple timeslots that are easier to use when making UI for users to pick a timeslot.
 
 ***
 
