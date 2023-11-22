@@ -1,54 +1,52 @@
-Object containing the results of a [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceRequest) including methods to get the individual resources.
+Object containing the results of a [DimensionRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordRequest) including methods to get the individual dimension records.
 
 ## Example
 ```javascript
-const resourceResult = gm.buildResourceRequest()
-   .includeAllResourcesAt(sfId1, sfId2)
-   .withType(sfTypeId)
+const dimensionResult = gm.buildDimensionRecordRequest()
    .withAvailableSlotsBetween(startDatetime, endDatetime)
    .getResults()
 ```
 
 ***
 
-### numberOfresources
+### numberOfDimensionRecords
 Syntax
 ```javascript
-numberOfresources()
+numberOfDimensionRecords()
 ```
 
 **Return value**:
-The number of resources in the result.
+The number of dimension records in the result.
 
 **Description**
 
-Gets the number of resources in the result.
+Gets the number of dimension records in the result.
 
 ***
 
-### getResourceIds
+### getObjectIds
 Syntax
 ```javascript
-getResourceIds()
+getObjectIds()
 ```
 
 **Return value**:
-A list of all the resource ids in the result.
+A list of all the dimension record ids in the result.
 
 **Description**
 
-Gets a list of all the resource ids in the result.
+Gets a list of all the dimension record ids in the result.
 
 ***
 
-### getResource
+### getDimensionRecord
 Syntax
 ```javascript
-getResource(idOrName)
+getDimensionRecord(idOrName)
 ```
 **Parameters**:
 - `idOrName`
-The id of name of the resource you want to receive
+The id of name of the dimension record you want to receive
 
 **Return value**:
-The [Resource](https://github.com/GoMeddo/js-sdk/wiki/Resource) matching the id of name.
+The [DimensionRecord](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecord) matching the id of name.
