@@ -8,10 +8,11 @@ Inherits methods from its parent, [SObject](https://github.com/GoMeddo/js-sdk/wi
 ### generateDimensionRecordTimeSlots
 Syntax
 ```javascript
-generateDimensionRecordTimeSlots()
+const config = new TimeSlotConfiguration();
+generateDimensionRecordTimeSlots(config);
 ```
 **Parameters**:
-- `config `
+- `config`
 The [TimeSlotConfiguration](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotConfiguration) to use to generate the timeslots.
 
 **Return value**:
