@@ -33,6 +33,22 @@ Creates a new [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceR
 
 ***
 
+### buildDimensionRecordRequest
+Syntax
+```javascript
+buildDimensionRecordRequest()
+```
+**Parameters***
+- `dimensionName ` The API name of the dimension object you want to request records for.
+
+**Return value**:
+A new [DimensionRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordRequest) authenticated to the connection of the GoMeddo object.
+
+**Description**
+Creates a new [DimensionRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordRequest) authenticated to the connection of the GoMeddo object.
+
+***
+
 ### buildReservationRequest
 Syntax
 ```javascript
