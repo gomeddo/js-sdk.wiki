@@ -24,6 +24,7 @@ TimeSlotConfiguration(config)
 
 
 `slotBoundary` determines the multiple of minutes that a slot needs to be past the hour to be allowed to start there.
+
 Example: if you provide 15 for this parameter slots are only allowed to start on a full hour or 15,30,45 minutes past a full hour.
 
 Example: if you provide 5 for this parameter slots are only allowed to start on a full hour or 5,10,15,20,25,30,35,40,45,50,55 minutes past a full hour.
