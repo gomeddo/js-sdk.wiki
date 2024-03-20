@@ -36,7 +36,7 @@ Creates a new [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceR
 ### buildDimensionRecordRequest
 Syntax
 ```javascript
-buildDimensionRecordRequest()
+buildDimensionRecordRequest(dimensionName)
 ```
 **Parameters***
 - `dimensionName` The API name of the dimension object you want to request records for.
