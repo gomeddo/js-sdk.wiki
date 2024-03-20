@@ -2,7 +2,7 @@ Object that allows you to add different filters before sending a request for dim
 
 ## Example
 ```javascript
-const dimensionResult = gm.buildDimensionRecordRequest()
+const dimensionResult = gm.buildDimensionRecordRequest(dimensionName)
    .withAvailableSlotsBetween(startDatetime, endDatetime)
    .getResults()
 ```
