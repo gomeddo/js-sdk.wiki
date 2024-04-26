@@ -51,7 +51,7 @@ getReservationContact(idOrName)
 The Id or the Name of the reservation contact to retrieve.
 
 **Return value**:
-A single [ReservationContact](https://github.com/GoMeddo/js-sdk/wiki/ReservationTimeSlot) object or `undefined`
+A single [ReservationContact](https://github.com/GoMeddo/js-sdk/wiki/ReservationContact) object or `undefined`
 
 **Description**
 
