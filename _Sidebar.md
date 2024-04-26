@@ -10,6 +10,8 @@
 - [ReservationRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationRequest)
 - [ReservationResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationResult)
 - [ReservationContactRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactRequest)
+- [TimeSlotsRequest](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsRequest)
+- [TimeSlotsResult](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsResult)
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
     - [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation)
@@ -30,6 +32,7 @@
     - [SimpleTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/SimpleTimeSlot)
     - [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot)
     - [ServiceTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ServiceTimeSlot)
+    - [ReservationTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ReservationTimeSlot)
 - Examples
     - [Getting resources in a specific city of a specific type](https://github.com/GoMeddo/js-sdk/wiki/Getting-resources-in-a-specific-city-of-a-specific-type)
     - [Find an available resource and book a reservation and service with a contact](https://github.com/GoMeddo/js-sdk/wiki/Find-an-available-resource-and-book-a-reservation-and-service-with-a-contact)
