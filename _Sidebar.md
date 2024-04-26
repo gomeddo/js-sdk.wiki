@@ -12,6 +12,7 @@
 - [ReservationContactRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactRequest)
 - [TimeSlotsRequest](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsRequest)
 - [TimeSlotsResult](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsResult)
+- [ReservationContactsRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactsRequest)
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
     - [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation)
