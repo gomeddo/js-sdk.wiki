@@ -28,3 +28,14 @@ getCustomProperty(propertyName)
 
 **Description**
 Gets a custom property on this sObject. Used to get custom or standard fields on the sObject.
+
+### removeCustomProperty
+Syntax
+```javascript
+removeCustomProperty(propertyName)
+```
+**Parameters**
+- `propertyName` The fieldname of the custom field you want to remove from this sObject.
+
+**Description**
+Removes a custom property from this sObject. Used to remove custom or standard fields on the sObject.
