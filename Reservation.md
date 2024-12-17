@@ -109,7 +109,7 @@ Syntax
 setContact(contact)
 ```
 **Parameters**
-- `contact` The[Contact](https://github.com/GoMeddo/js-sdk/wiki/Contact) to attach to the reservation.
+- `contact` The [Contact](https://github.com/GoMeddo/js-sdk/wiki/Contact) to attach to the reservation.
 
 **Return value**:
 This reservation
@@ -125,13 +125,13 @@ Syntax
 setLead(lead)
 ```
 **Parameters**
-- `lead` The[Lead](https://github.com/GoMeddo/js-sdk/wiki/Lead) to attach to the reservation.
+- `lead` The [Lead](https://github.com/GoMeddo/js-sdk/wiki/Lead) to attach to the reservation.
 
 **Return value**:
 This reservation
 
 **Description**
-Sets a lead to be attached to this reservation. This lead will be linked through the lead lookup. The lead will be duplicate checked and the existing lead will be linked instead if already found.
+Sets a lead to be attached to this reservation. This lead will either be linked through reservation contact or through the lead lookup. This can be configured in salesforce. The lead will be duplicate checked and the existing lead will be linked instead if already found.
 
 ***
 
