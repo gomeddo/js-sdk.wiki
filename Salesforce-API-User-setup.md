@@ -44,8 +44,9 @@ To retrieve resources through the [ResourceRequest](https://github.com/GoMeddo/j
 To save a reservation through the [saveReservation](https://github.com/GoMeddo/js-sdk/wiki/GoMeddo#savereservation) method
 1. Create permission on the B25__Reservation__c and the fields that you set on the reservation.
 2. If adding a contact. Create permission on contact and the fields set on the contact.
-3. If connecting the contact through reservation contacts is enabled Create permission on B25__ReservationContact__c and the B25__Reservation_Lookup__c and B25__Contact_Lookup__c fields
-4. If adding a lead permission on the Lead SObject and fields set on the lead.
+3. If adding a lead. Create permission on lead and the fields set on the lead.
+4. If connecting the contact through reservation contacts is enabled Create permission on B25__ReservationContact__c and the B25__Reservation_Lookup__c and B25__Contact_Lookup__c fields
+5. If connecting the lead through reservation contacts is enabled Create permission on B25__ReservationContact__c and the B25__Reservation_Lookup__c and B25LP__Lead__c fields
 
 ### Running the price calculation
 If you use a custom price calculation that uses fields and check their permission those permissions will be required.
