@@ -1,4 +1,4 @@
-# Welcome to the GoMeddo js SDK wiki!
+# Welcome to the GoMeddo JS SDK wiki!
 
 The GoMeddo js SDK is a javascript package meant to allow for easy communication with your GoMeddo implementation on Salesforce.
 
