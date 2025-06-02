@@ -123,6 +123,20 @@ The same [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) with 
 **Description**
 Runs the price calculation configured in salesforce for this reservation without inserting the reservation into the database. Meant to be used to display the price of the reservation to users before creating the reservation.
 
+***
+
+### buildBlueprintRecordRequest
+Syntax
+```javascript
+buildBlueprintRecordRequest()
+```
+
+**Return value**:
+A new [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest) authenticated to the connection of the GoMeddo object.
+
+**Description**
+Creates a new [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest) authenticated to the connection of the GoMeddo object.
+
 # Environment
 ## Example
 
