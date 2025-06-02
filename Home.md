@@ -28,7 +28,7 @@ You can also use the module in a script tag using unpkg.
 In this case you will be using the esm module instead of the comonjs module.
 ```html
 <script type="module">
-    import GoMeddo from "https://unpkg.com/@gomeddo/sdk@0.0.9/dist/esm/index.js";
+    import GoMeddo from "https://unpkg.com/@gomeddo/sdk@0.0.10/dist/esm/index.js";
 </script>
 ```
 
