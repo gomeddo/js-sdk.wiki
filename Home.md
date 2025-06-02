@@ -11,6 +11,7 @@ To do this the SDK provides helper objects and methods that allow you to:
 6. Update reservation records and child records.
 7. Delete reservation records and child records.
 8. Run the GoMeddo price calculation you configured without inserting the reservation.
+9. Retrieve reservation blueprints and their related child blueprints and field to set configurations.
 
 In this wiki you will find the technical documentation explaining the different objects and methods in the SDK.
 
