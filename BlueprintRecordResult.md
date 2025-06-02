@@ -52,4 +52,4 @@ getBlueprintRecord(idOrName)
 The id of name of the blueprint record you want to receive
 
 **Return value**:
-The [BlueprintRecord](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecord) matching the id or name.
+The [Blueprint](https://github.com/GoMeddo/js-sdk/wiki/Blueprint) matching the id or name.
