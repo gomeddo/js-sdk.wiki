@@ -32,6 +32,9 @@
 
 [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest)
 
+[BlueprintRecordResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordResult)
+
+
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
     - [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation)
