@@ -32,7 +32,7 @@
 
 [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest)
 
-SObjects
+- SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
     - [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation)
     - [DimensionRecord](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecord)
@@ -43,20 +43,20 @@ SObjects
     - [ServiceReservation](https://github.com/GoMeddo/js-sdk/wiki/ServiceReservation)
     - [ReservationContact](https://github.com/GoMeddo/js-sdk/wiki/ReservationContact)
 
-Conditions
+- Conditions
     - [ConditionElement](https://github.com/GoMeddo/js-sdk/wiki/ConditionElement)
     - [Condition](https://github.com/GoMeddo/js-sdk/wiki/Condition)
     - [AndCondition](https://github.com/GoMeddo/js-sdk/wiki/AndCondition)
     - [OrCondition](https://github.com/GoMeddo/js-sdk/wiki/OrCondition)
     - [JoinCondition](https://github.com/GoMeddo/js-sdk/wiki/JoinCondition)
 
-Timeslots
+- Timeslots
     - [TimeSlot](https://github.com/GoMeddo/js-sdk/wiki/TimeSlot)
     - [SimpleTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/SimpleTimeSlot)
     - [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot)
     - [ServiceTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ServiceTimeSlot)
     - [ReservationTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ReservationTimeSlot)
 
-Examples
+- Examples
     - [Getting resources in a specific city of a specific type](https://github.com/GoMeddo/js-sdk/wiki/Getting-resources-in-a-specific-city-of-a-specific-type)
     - [Find an available resource and book a reservation and service with a contact](https://github.com/GoMeddo/js-sdk/wiki/Find-an-available-resource-and-book-a-reservation-and-service-with-a-contact)
