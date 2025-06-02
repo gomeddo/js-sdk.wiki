@@ -1,6 +1,8 @@
-- [Home](https://github.com/GoMeddo/js-sdk/wiki)
-- [GoMeddo](https://github.com/GoMeddo/js-sdk/wiki/GoMeddo)
-- [Salesforce Settings](https://github.com/GoMeddo/js-sdk/wiki/Salesforce-Settings)
+[Home](https://github.com/GoMeddo/js-sdk/wiki)
+
+[GoMeddo](https://github.com/GoMeddo/js-sdk/wiki/GoMeddo)
+
+[Salesforce Settings](https://github.com/GoMeddo/js-sdk/wiki/Salesforce-Settings)
 - [Salesforce Permissions](https://github.com/GoMeddo/js-sdk/wiki/Salesforce-API-User-setup)
 - [Required package versions](https://github.com/GoMeddo/js-sdk/wiki/Required-package-versions)
 - [DimensionRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordRequest)
