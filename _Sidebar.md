@@ -45,6 +45,7 @@
     - [Service](https://github.com/GoMeddo/js-sdk/wiki/Service)
     - [ServiceReservation](https://github.com/GoMeddo/js-sdk/wiki/ServiceReservation)
     - [ReservationContact](https://github.com/GoMeddo/js-sdk/wiki/ReservationContact)
+    - [Blueprint](https://github.com/GoMeddo/js-sdk/wiki/Blueprint)
 
 - Conditions
     - [ConditionElement](https://github.com/GoMeddo/js-sdk/wiki/ConditionElement)
