@@ -34,6 +34,8 @@
 
 [BlueprintRecordResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordResult)
 
+[BlueprintTimeslotsResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsResult)
+
 
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
