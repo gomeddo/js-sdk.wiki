@@ -151,6 +151,24 @@ A new [BlueprintTimeslotsRequest](https://github.com/GoMeddo/js-sdk/wiki/Bluepri
 **Description**
 Creates a new [BlueprintTimeslotsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsRequest) authenticated to the connection of the GoMeddo object.
 
+***
+
+### buildBlueprintFieldOptionsRequest
+Syntax
+```javascript
+buildBlueprintFieldOptionsRequest(blueprintIdentifier, fieldIdentifier)
+```
+
+**Parameters**
+- `blueprintIdentifier` The name/id of the blueprint the field to set is attached to.
+- `fieldIdentifier` The apiName/id of the field to set to retrieve options for.
+
+**Return value**:
+A new [BlueprintFieldOptionsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintFieldOptionsRequest) authenticated to the connection of the GoMeddo object.
+
+**Description**
+Creates a new [BlueprintFieldOptionsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintFieldOptionsRequest) authenticated to the connection of the GoMeddo object.
+
 # Environment
 ## Example
 
