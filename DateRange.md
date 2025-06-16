@@ -41,7 +41,7 @@ Syntax
 setOffsetDays(offsetDays)
 ```
 **Parameters**:
-- `durationDays`
+- `offsetDays`
 The number of days to offset the date range from the specified start date. Will default to 0 if left unspecified.
 
 **Return value**:
