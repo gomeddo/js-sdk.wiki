@@ -8,36 +8,24 @@
 
 [Required package versions](https://github.com/GoMeddo/js-sdk/wiki/Required-package-versions)
 
-[DimensionRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordRequest)
+- Requests
+    - [DimensionRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordRequest)
+    - [ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceRequest)
+    - [ReservationRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationRequest)
+    - [TimeSlotsRequest](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsRequest)
+    - [ReservationContactRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactRequest)
+    - [ReservationContactsRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactsRequest)
+    - [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest)
+    - [BlueprintTimeslotsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsRequest)
 
-[DimensionRecordResult](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordResult)
-
-[ResourceRequest](https://github.com/GoMeddo/js-sdk/wiki/ResourceRequest)
-
-[ResourceResult](https://github.com/GoMeddo/js-sdk/wiki/ResourceResult)
-
-[ReservationRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationRequest)
-
-[ReservationResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationResult)
-
-[ReservationContactRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactRequest)
-
-[TimeSlotsRequest](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsRequest)
-
-[TimeSlotsResult](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsResult)
-
-[ReservationContactsRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactsRequest)
-
-[ReservationContactsResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactsResult)
-
-[BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest)
-
-[BlueprintRecordResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordResult)
-
-[BlueprintTimeslotsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsRequest)
-
-[BlueprintTimeslotsResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsResult)
-
+- Results
+    - [DimensionRecordResult](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordResult)
+    - [ResourceResult](https://github.com/GoMeddo/js-sdk/wiki/ResourceResult)
+    - [ReservationResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationResult)
+    - [TimeSlotsResult](https://github.com/GoMeddo/js-sdk/wiki/TimeSlotsResult)
+    - [ReservationContactsResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactsResult)
+    - [BlueprintRecordResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordResult)
+    - [BlueprintTimeslotsResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsResult)
 
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
