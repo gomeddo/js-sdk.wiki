@@ -64,6 +64,7 @@
     - [AvailabilityTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/AvailabilityTimeSlot)
     - [ServiceTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ServiceTimeSlot)
     - [ReservationTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ReservationTimeSlot)
+    - [ReservationCollectionTimeSlot](https://github.com/GoMeddo/js-sdk/wiki/ReservationCollectionTimeSlot)
 
 - Examples
     - [Getting resources in a specific city of a specific type](https://github.com/GoMeddo/js-sdk/wiki/Getting-resources-in-a-specific-city-of-a-specific-type)
