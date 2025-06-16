@@ -41,6 +41,7 @@
 
 - Helpers
     - [DateRange](https://github.com/GoMeddo/js-sdk/wiki/DateRange)
+    - [ReservationCollection](https://github.com/GoMeddo/js-sdk/wiki/ReservationCollection)
 
 - Conditions
     - [ConditionElement](https://github.com/GoMeddo/js-sdk/wiki/ConditionElement)
