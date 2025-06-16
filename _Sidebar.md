@@ -39,6 +39,9 @@
     - [ReservationContact](https://github.com/GoMeddo/js-sdk/wiki/ReservationContact)
     - [Blueprint](https://github.com/GoMeddo/js-sdk/wiki/Blueprint)
 
+- Wrappers
+    - [DateRange](https://github.com/GoMeddo/js-sdk/wiki/DateRange)
+
 - Conditions
     - [ConditionElement](https://github.com/GoMeddo/js-sdk/wiki/ConditionElement)
     - [Condition](https://github.com/GoMeddo/js-sdk/wiki/Condition)
