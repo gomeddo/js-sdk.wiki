@@ -137,6 +137,20 @@ A new [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintR
 **Description**
 Creates a new [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest) authenticated to the connection of the GoMeddo object.
 
+***
+
+### buildBlueprintTimeSlotsRequest
+Syntax
+```javascript
+buildBlueprintTimeSlotsRequest()
+```
+
+**Return value**:
+A new [BlueprintTimeslotsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsRequest) authenticated to the connection of the GoMeddo object.
+
+**Description**
+Creates a new [BlueprintTimeslotsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsRequest) authenticated to the connection of the GoMeddo object.
+
 # Environment
 ## Example
 
