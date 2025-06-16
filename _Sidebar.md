@@ -17,6 +17,7 @@
     - [ReservationContactsRequest](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactsRequest)
     - [BlueprintRecordRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordRequest)
     - [BlueprintTimeslotsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsRequest)
+    - [BlueprintFieldOptionsRequest](https://github.com/GoMeddo/js-sdk/wiki/BlueprintFieldOptionsRequest)
 
 - Results
     - [DimensionRecordResult](https://github.com/GoMeddo/js-sdk/wiki/DimensionRecordResult)
@@ -26,6 +27,7 @@
     - [ReservationContactsResult](https://github.com/GoMeddo/js-sdk/wiki/ReservationContactsResult)
     - [BlueprintRecordResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintRecordResult)
     - [BlueprintTimeslotsResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintTimeslotsResult)
+    - [BlueprintFieldOptionsResult](https://github.com/GoMeddo/js-sdk/wiki/BlueprintFieldOptionsResult)
 
 - SObjects
     - [SObject](https://github.com/GoMeddo/js-sdk/wiki/SObject)
