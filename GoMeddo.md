@@ -87,7 +87,7 @@ saveFrontendBuilderReservation(reservation, frontendBuilderDetails)
 ```
 **Parameters***
 - `reservation` A [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) that should be created in the connected salesforce org.
-- `frontendBuilderDetails` A [FrontendBuilderDetails](https://github.com/GoMeddo/js-sdk/wiki/Reservation) helper object containing information specific to the frontend configuration.
+- `frontendBuilderDetails` A [FrontendBuilderDetails](https://github.com/gomeddo/js-sdk/wiki/FrontendBuilderDetails) helper object containing information specific to the frontend configuration.
 **Return value**:
 A new [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) object with the fields of the old reservation and any newly populated or changed fields from salesforce.
 
