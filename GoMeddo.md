@@ -108,7 +108,7 @@ cancelFrontendBuilderReservation(reservationCancellationId, frontendBuilderDetai
 A new [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) object with the updated cancellation Reservation Status.
 
 **Description**
-Cancels a reservation generated from the frontend builder context in the related the salesforce org. Will return a Reservation object containing the Id and Cancellation Reservation Status designated in the Salesforce org settings for the related frontend builder configuration.
+Cancels a reservation generated from the frontend builder context in the related salesforce org. Will return a Reservation object containing the Id and Cancellation Reservation Status designated in the Salesforce org settings for the related frontend builder configuration.
 
 ***
 
