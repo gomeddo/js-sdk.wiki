@@ -78,23 +78,6 @@ Saves a reservation with any attached objects to the salesforce org. How and if 
 
 ***
 
-### cancelFrontendBuilderReservation
-Syntax
-```javascript
-cancelFrontendBuilderReservation(reservationCancellationId, frontendBuilderDetails)
-```
-**Parameters***
-- `reservationCancellationId` A UUID string that is generated in the related Salesforce org during the initial creation of the Reservation.
-- `frontendBuilderDetails` A [FrontendBuilderDetails](https://github.com/gomeddo/js-sdk/wiki/FrontendBuilderDetails) helper object containing information specific to the frontend configuration.
-
-**Return value**:
-A new [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) object with the updated cancellation Reservation Status.
-
-**Description**
-Cancels a reservation generated from the frontend builder context in the related salesforce org. Will return a Reservation object containing the Id and Cancellation Reservation Status designated in the Salesforce org settings for the related frontend builder configuration.
-
-***
-
 ### updateReservation
 equivalent to updateReservations([reservation])
 
