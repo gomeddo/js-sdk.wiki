@@ -78,23 +78,6 @@ Saves a reservation with any attached objects to the salesforce org. How and if 
 
 ***
 
-### saveFrontendBuilderReservation
-Syntax
-```javascript
-saveFrontendBuilderReservation(reservation, frontendBuilderDetails)
-```
-**Parameters***
-- `reservation` A [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) that should be created in the connected salesforce org.
-- `frontendBuilderDetails` A [FrontendBuilderDetails](https://github.com/gomeddo/js-sdk/wiki/FrontendBuilderDetails) helper object containing information specific to the frontend configuration.
-
-**Return value**:
-A new [Reservation](https://github.com/GoMeddo/js-sdk/wiki/Reservation) object with the fields of the old reservation and any newly populated or changed fields from salesforce.
-
-**Description**
-Saves a reservation generated from the frontend builder context with any attached objects to the salesforce org. How and if the contact/lead will be saved and linked to the reservation is dependant on the settings in the salesforce org. The contact and lead will also be duplicate checked and if an existing lead/contact was found that will be linked instead.
-
-***
-
 ### cancelFrontendBuilderReservation
 Syntax
 ```javascript
